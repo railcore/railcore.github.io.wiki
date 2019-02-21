@@ -1,4 +1,5 @@
-===== Hardware Components =====
+
+# Hardware Components
 {{ ::railcore2.jpg?direct&250|Railcore 2}}
   * [[Things to Consider Before Ordering Parts]]
   * Mechanics
@@ -25,7 +26,7 @@
     * [[Frame Extrusions]]
     * [[Mag Bed Flex Plates]]
 
-===== Firmware and Configuration =====
+# Firmware and Configuration
  Example configurations for several firmwares using different controllers with the standard railcore configurations
 
   * Duet WiFi
@@ -45,23 +46,23 @@
     * Repetier Firmware
   * Slicers
     * [[Simplify3D 250Z]]
-===== Commissioning =====
+# Commissioning
 
   * Commissioning introduction
   * [[Update your firmware]]
   * [[Commissioning – Duet]]
   * [[Commissioning - Railcore]]
 
-===== Sample Builds =====
+# Sample Builds
 
 - JohnOCFII Imgur Gallery https://imgur.com/a/edVEg4K
-===== Variations & Customizations =====
+# Variations & Customizations
 
-==== Configuration Options ====
+## Configuration Options
   * [[Duet Switchless X/Y Homing]]
   * [[Tool Offset Z configuration]]
 
-==== Improving durability ====
+## Improving durability
 There are some milled aluminium replacement parts available 
 
 these include:
@@ -72,11 +73,11 @@ these include:
   * [[http://www.mandalaroseworks.com/product/railcore|X Carriage Mounts]]
   * [[http://www.mandalaroseworks.com/product/railcore#lbrackets|Aluminium L Brackets]]
 
-==== How To's ====
+## How To's
 A list of how-to's on various aspects of the Railcore build:
   * [[Aligning the X Carriages/Y Rail]]
 
-==== Community Modifications ====
+## Community Modifications
 
 A list of contributed modifications by builders:
   * [[Addons]]
